@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 32" width="1000" height="32" role="img" aria-label="Persona 5 Monochrome Slash Divider">
+  <rect x="0" y="15" width="1000" height="2" fill="#ffffff" opacity="0.22"/>
+  <g transform="translate(420, 4) skewX(-18)">
+    <rect x="3" y="3" width="160" height="22" fill="#ffffff"/>
+    <rect x="0" y="0" width="160" height="22" fill="#0a0a0a" stroke="#ffffff" stroke-width="2"/>
+    <text x="80" y="15" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="900" letter-spacing="2.2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">★ CASE FILE ★</text>
+  </g>
+</svg>
