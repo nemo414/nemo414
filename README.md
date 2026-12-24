@@ -24,6 +24,12 @@ Information Systems undergraduate at **Universitas Sriwijaya** focused on **Soft
 
 I build structured applications and analytical tools, ranging from full-stack web information systems and statistical forecasting models to low-latency matching engines in Go and interactive 3D web experiences. Currently working as a **System Analyst Intern** at **PT PLN (Persero) UID S2JB Palembang** in the Distribution System Planning subdivision.
 
+### `// EXPERIENCE & EDUCATION`
+
+- **`LOG-01` · System Analyst Intern** · **PT PLN (Persero) UID S2JB Palembang** *(Current)* · Distribution Division, Distribution System Planning Subdivision
+- **`LOG-02` · Information Systems '24** · **Universitas Sriwijaya** *(2024 - Present)* · Faculty of Computer Science (FASILKOM)
+- **`LOG-03` · High School** · **SMAIT Al-Kahfi** *(2021 - 2024)*
+
 <p align="center">
   <img src="./assets/divider-slash.svg" alt="Case File Divider" width="100%" />
 </p>
@@ -40,6 +46,8 @@ I build structured applications and analytical tools, ranging from full-stack we
 | `FILE-06` | **[Para Laundry](https://para-laundry.vercel.app/)** | Web IS · SME | `Next.js` `TypeScript` `MySQL` `Vercel` | [Live Site ↗](https://para-laundry.vercel.app/) |
 | `FILE-07` | **[Code of the Mystery](https://github.com/akira4n/code-of-the-mistery)** | Android RPG | `Kotlin` `Android SDK` `Gamification` | [GitHub ↗](https://github.com/akira4n/code-of-the-mistery) |
 | `FILE-08` | **[constant-product-amm](https://github.com/nemo414/constant-product-amm)** | DeFi · Quant | `Solidity` `Hardhat` `Docker` `Sepolia` | [GitHub ↗](https://github.com/nemo414/constant-product-amm) |
+
+**Other Live Deployed Websites:** [BerKode ↗](https://berkode.vercel.app/) · [Indralaya FitPulse ↗](https://indralayafitpulse.vercel.app/) · [REKAGIZI MBG ↗](https://makan-bergizi-gratis-nine.vercel.app/)
 
 > View all **11 Case Files** and the interactive semi-3D **Visual Showcase** at **[alidzaki.vercel.app](https://alidzaki.vercel.app)**.
 
