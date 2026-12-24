@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="Ali Dzaki Detective Investigation Board Portfolio Banner">
+  <defs>
+    <radialGradient id="spot" cx="50%" cy="18%" r="65%">
+      <stop offset="0%" stop-color="#ffdca8" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#7c522d" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#090705" stop-opacity="0.92"/>
+    </radialGradient>
+    <pattern id="corkDots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#5e3d21"/>
+      <rect x="2" y="3" width="3" height="2" fill="#734c2a" opacity="0.7"/>
+      <rect x="10" y="7" width="4" height="2" fill="#492d16" opacity="0.75"/>
+      <rect x="5" y="12" width="3" height="2" fill="#825732" opacity="0.6"/>
+      <circle cx="13" cy="3" r="1" fill="#2c1a0c" opacity="0.65"/>
+      <circle cx="3" cy="10" r="0.9" fill="#2c1a0c" opacity="0.55"/>
+    </pattern>
+    <pattern id="halftone" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity="0.14"/>
+    </pattern>
+    <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="4" dy="5" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+    <style>
+      @keyframes floatMote {
+        0%, 100% { transform: translateY(0px); opacity: 0.25; }
+        50% { transform: translateY(-9px); opacity: 0.72; }
+      }
+      @keyframes pulsePin {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      .mote1 { animation: floatMote 5.5s ease-in-out infinite; }
+      .mote2 { animation: floatMote 7.2s ease-in-out infinite 1.2s; }
+      .mote3 { animation: floatMote 6.1s ease-in-out infinite 2.4s; }
+      .pin { animation: pulsePin 3s ease-in-out infinite; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Walnut Frame -->
+  <rect x="0" y="0" width="1000" height="320" rx="8" fill="#1e120a"/>
+  <rect x="10" y="10" width="980" height="300" rx="3" fill="url(#corkDots)"/>
+  <rect x="10" y="10" width="980" height="300" rx="3" fill="url(#spot)"/>
+
+  <!-- Subtle Spotlight Cone -->
+  <polygon points="445,10 555,10 810,310 190,310" fill="#ffe5be" opacity="0.06"/>
+
+  <!-- Physical Dark Red Detective Yarn Strings (board property only) -->
+  <g stroke="#7a1515" stroke-width="2.2" fill="none" opacity="0.88">
+    <path d="M 148 76 Q 310 110 498 62"/>
+    <path d="M 852 76 Q 690 112 502 62"/>
+    <path d="M 142 236 Q 315 215 498 258"/>
+    <path d="M 858 236 Q 685 215 502 258"/>
+    <path d="M 148 76 Q 112 156 142 236" opacity="0.55"/>
+    <path d="M 852 76 Q 888 156 858 236" opacity="0.55"/>
+  </g>
+
+  <!-- Left Top Mini Evidence Card: CASE FILES -->
+  <g transform="translate(46, 48) rotate(-4)" filter="url(#cardShadow)">
+    <rect width="174" height="92" fill="#f0eadf" stroke="#151515" stroke-width="2"/>
+    <rect x="8" y="8" width="158" height="20" fill="#111111"/>
+    <text x="14" y="22" fill="#ffffff" font-size="10" font-weight="800" class="mono">CASE #03 // REPOS</text>
+    <text x="12" y="47" fill="#111111" font-size="12" font-weight="900" class="sans">11 CASE FILES</text>
+    <text x="12" y="64" fill="#3a3a3a" font-size="9.5" font-weight="700" class="mono">QUANT · DS · WEB 3D</text>
+    <text x="12" y="80" fill="#555555" font-size="8.5" class="mono">GO · PYTHON · TS · KT</text>
+    <circle cx="87" cy="4" r="5" fill="#d4d4d4" stroke="#111111" stroke-width="1.2" class="pin"/>
+  </g>
+
+  <!-- Left Bottom Sticky Note: QUANT -->
+  <g transform="translate(56, 188) rotate(3)" filter="url(#cardShadow)">
+    <rect width="158" height="86" fill="#e6d89c" stroke="#221e14" stroke-width="1.5"/>
+    <rect width="158" height="14" fill="#000000" opacity="0.1"/>
+    <text x="12" y="30" fill="#181612" font-size="9.5" font-weight="800" class="mono">QUANT &amp; SYSTEMS</text>
+    <text x="12" y="52" fill="#181612" font-size="13" font-weight="900" class="mono">x · y = k  |  O(1) LOB</text>
+    <text x="12" y="72" fill="#332e22" font-size="9" font-weight="700" class="mono">BYBIT WS · MONTE CARLO</text>
+    <circle cx="79" cy="4" r="4.5" fill="#d4d4d4" stroke="#111111" stroke-width="1.2"/>
+  </g>
+
+  <!-- Right Top Mini Evidence Card: EXPERIENCE -->
+  <g transform="translate(778, 44) rotate(3.5)" filter="url(#cardShadow)">
+    <rect width="178" height="94" fill="#f0eadf" stroke="#151515" stroke-width="2"/>
+    <rect x="8" y="8" width="162" height="20" fill="#111111"/>
+    <text x="14" y="22" fill="#ffffff" font-size="10" font-weight="800" class="mono">CASE #02 // LOG</text>
+    <text x="12" y="47" fill="#111111" font-size="11.5" font-weight="900" class="sans">PT PLN UID S2JB</text>
+    <text x="12" y="63" fill="#3a3a3a" font-size="9.5" font-weight="700" class="mono">SYSTEM ANALYST INTERN</text>
+    <text x="12" y="80" fill="#555555" font-size="8.5" class="mono">UNIV. SRIWIJAYA · SI '24</text>
+    <circle cx="89" cy="4" r="5" fill="#d4d4d4" stroke="#111111" stroke-width="1.2" class="pin"/>
+  </g>
+
+  <!-- Right Bottom Mini Evidence Card: RESEARCH & KAGGLE -->
+  <g transform="translate(776, 186) rotate(-3)" filter="url(#cardShadow)">
+    <rect width="178" height="88" fill="#eae2c8" stroke="#151515" stroke-width="1.8"/>
+    <rect x="8" y="8" width="162" height="19" fill="#111111"/>
+    <text x="14" y="21" fill="#ffffff" font-size="9.5" font-weight="800" class="mono">CASE #04 // PAPERS</text>
+    <text x="12" y="46" fill="#111111" font-size="11" font-weight="900" class="mono">SIMTEK &amp; INFOMATEK '26</text>
+    <text x="12" y="64" fill="#222222" font-size="10" font-weight="800" class="mono">KAGGLE #18 GOLD MEDAL</text>
+    <text x="12" y="79" fill="#444444" font-size="8.5" class="mono">CODEFORCES // ALIDZAKRD</text>
+    <circle cx="89" cy="4" r="4.5" fill="#d4d4d4" stroke="#111111" stroke-width="1.2"/>
+  </g>
+
+  <!-- Center Persona 5 Black & White Dossier Plaque (100% Monochrome) -->
+  <g transform="translate(262, 46)" filter="url(#cardShadow)">
+    <!-- Hard white offset shadow -->
+    <rect x="7" y="7" width="476" height="226" fill="#ffffff"/>
+    <!-- Main black card -->
+    <rect x="0" y="0" width="476" height="226" fill="#0a0a0a" stroke="#ffffff" stroke-width="3"/>
+    <rect x="0" y="0" width="476" height="226" fill="url(#halftone)"/>
+
+    <!-- Top skewed badge -->
+    <g transform="translate(24, 22) skewX(-10)">
+      <rect width="188" height="24" fill="#ffffff"/>
+      <text x="12" y="16" fill="#000000" font-size="11" font-weight="900" letter-spacing="1.4" class="mono">CONFIDANT FILE // #00</text>
+    </g>
+
+    <!-- Corner index -->
+    <text x="452" y="38" text-anchor="end" fill="#a3a3a3" font-size="11" font-weight="800" letter-spacing="1.2" class="mono">PALEMBANG, ID</text>
+
+    <!-- Name -->
+    <text x="24" y="92" fill="#ffffff" font-size="31" font-weight="900" letter-spacing="1.2" class="sans">MUHAMMAD ALI DZAKI</text>
+
+    <!-- Highlighted P5 skewed role bar -->
+    <g transform="translate(24, 108) skewX(-6)">
+      <rect width="428" height="28" fill="#ffffff"/>
+      <text x="14" y="19" fill="#000000" font-size="12.5" font-weight="900" letter-spacing="1.1" class="mono">SOFTWARE ENGINEER · SYSTEM ANALYST · DATA ANALYST</text>
+    </g>
+
+    <!-- Institution line -->
+    <text x="24" y="162" fill="#d4d4d4" font-size="12" font-weight="600" class="sans">Information Systems, Universitas Sriwijaya  |  Intern @ PT PLN UID S2JB</text>
+
+    <!-- CTA Pill -->
+    <g transform="translate(24, 180) skewX(-8)">
+      <rect x="3" y="3" width="320" height="28" fill="#ffffff"/>
+      <rect width="320" height="28" fill="#0a0a0a" stroke="#ffffff" stroke-width="2"/>
+      <text x="14" y="18.5" fill="#ffffff" font-size="11" font-weight="900" letter-spacing="1.2" class="mono">★ 3D PORTFOLIO  //  ALIDZAKI.VERCEL.APP ↗</text>
+    </g>
+
+    <!-- Top metallic pin -->
+    <circle cx="238" cy="-2" r="7" fill="#e5e5e5" stroke="#111111" stroke-width="1.8"/>
+    <circle cx="236" cy="-4" r="2" fill="#ffffff"/>
+  </g>
+
+  <!-- Subtle Floating Dust Motes -->
+  <circle cx="310" cy="40" r="2.2" fill="#ffe8c2" class="mote1"/>
+  <circle cx="690" cy="58" r="1.8" fill="#ffe8c2" class="mote2"/>
+  <circle cx="235" cy="272" r="2" fill="#ffe8c2" class="mote3"/>
+  <circle cx="745" cy="264" r="2.1" fill="#ffe8c2" class="mote1"/>
+  <circle cx="515" cy="296" r="1.6" fill="#ffe8c2" class="mote2"/>
+</svg>
