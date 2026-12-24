@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 128" width="1000" height="128" role="img" aria-label="Ali Dzaki Dossier Highlights">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Card 1: Role -->
+  <g transform="translate(8, 10)">
+    <rect x="5" y="5" width="230" height="104" fill="#ffffff"/>
+    <rect width="230" height="104" fill="#0e0e0e" stroke="#ffffff" stroke-width="2"/>
+    <rect x="14" y="14" width="94" height="20" fill="#ffffff"/>
+    <text x="20" y="28" fill="#000000" font-size="10" font-weight="900" class="mono">01 // INTERN</text>
+    <text x="14" y="59" fill="#ffffff" font-size="16" font-weight="900" class="sans">PT PLN UID S2JB</text>
+    <text x="14" y="79" fill="#cccccc" font-size="11" font-weight="700" class="mono">System Analyst Intern</text>
+    <text x="14" y="94" fill="#888888" font-size="9.5" class="mono">Distribution Planning</text>
+  </g>
+
+  <!-- Card 2: Kaggle -->
+  <g transform="translate(258, 10)">
+    <rect x="5" y="5" width="230" height="104" fill="#ffffff"/>
+    <rect width="230" height="104" fill="#ffffff" stroke="#000000" stroke-width="2.5"/>
+    <rect x="14" y="14" width="104" height="20" fill="#000000"/>
+    <text x="20" y="28" fill="#ffffff" font-size="10" font-weight="900" class="mono">02 // KAGGLE</text>
+    <text x="14" y="59" fill="#000000" font-size="16" font-weight="900" class="sans">RANK #18 · GOLD</text>
+    <text x="14" y="79" fill="#222222" font-size="11" font-weight="700" class="mono">Kaggriculture AI Agent</text>
+    <text x="14" y="94" fill="#555555" font-size="9.5" class="mono">Score 3026.3 · @alidzaki</text>
+  </g>
+
+  <!-- Card 3: Publications -->
+  <g transform="translate(508, 10)">
+    <rect x="5" y="5" width="230" height="104" fill="#ffffff"/>
+    <rect width="230" height="104" fill="#0e0e0e" stroke="#ffffff" stroke-width="2"/>
+    <rect x="14" y="14" width="114" height="20" fill="#ffffff"/>
+    <text x="20" y="28" fill="#000000" font-size="10" font-weight="900" class="mono">03 // RESEARCH</text>
+    <text x="14" y="59" fill="#ffffff" font-size="16" font-weight="900" class="sans">2 PAPERS (2026)</text>
+    <text x="14" y="79" fill="#cccccc" font-size="11" font-weight="700" class="mono">Simtek &amp; Infomatek</text>
+    <text x="14" y="94" fill="#888888" font-size="9.5" class="mono">AI Retail · Laundry SIM</text>
+  </g>
+
+  <!-- Card 4: Portfolio -->
+  <g transform="translate(758, 10)">
+    <rect x="5" y="5" width="230" height="104" fill="#ffffff"/>
+    <rect width="230" height="104" fill="#0e0e0e" stroke="#ffffff" stroke-width="2"/>
+    <rect x="14" y="14" width="118" height="20" fill="#ffffff"/>
+    <text x="20" y="28" fill="#000000" font-size="10" font-weight="900" class="mono">04 // ARCHIVE</text>
+    <text x="14" y="59" fill="#ffffff" font-size="16" font-weight="900" class="sans">11 CASE FILES</text>
+    <text x="14" y="79" fill="#cccccc" font-size="11" font-weight="700" class="mono">Quant · Data · Web 3D</text>
+    <text x="14" y="94" fill="#888888" font-size="9.5" class="mono">alidzaki.vercel.app ↗</text>
+  </g>
+</svg>
